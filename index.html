@@ -1,0 +1,129 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nishant | Personal Website</title>
+  <script>
+    try {
+      if (localStorage.getItem("nishant-website-theme") === "dark") {
+        document.documentElement.dataset.theme = "dark";
+      }
+    } catch {
+      // Keep the default light theme if browser storage is unavailable.
+    }
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <noscript><style>.preloader { display: none !important; }</style></noscript>
+</head>
+<body>
+  <div class="preloader" id="preloader" role="status" aria-label="Loading portfolio">
+    <div class="preloader-content">
+      <div class="preloader-mark" aria-hidden="true">
+        <span class="preloader-ring"></span>
+        <span class="preloader-initial">N</span>
+      </div>
+      <p class="preloader-text">Loading portfolio...</p>
+    </div>
+  </div>
+
+  <nav class="navigation" aria-label="Main navigation">
+    <a class="site-name" href="#home">Nishant</a>
+    <div class="navigation-links">
+      <a href="#about">About Me</a>
+      <a href="#interests">Interests</a>
+      <a href="#goals">Goals</a>
+      <a href="#achievement">Achievement</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+      <svg class="theme-icon moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.4 8.4 0 0 1 8.9 3.8a8.5 8.5 0 1 0 11.3 11.3Z" /></svg>
+      <svg class="theme-icon sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" /></svg>
+    </button>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">PERSONAL WEBSITE</p>
+          <h1>Hello, I'm Nishant!</h1>
+          <p class="typing-line" aria-label="Animated introduction">
+            <span id="typing-text"></span><span class="typing-cursor" aria-hidden="true"></span>
+          </p>
+          <p class="hero-description">I am a first-year Civil Engineering undergraduate student at IIT Bombay.</p>
+          <div class="portfolio-search" role="search" aria-label="Search this portfolio">
+            <form class="search-bar" id="portfolio-search-form">
+              <button class="search-submit" type="submit" aria-label="Search portfolio">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" /><path d="m16 16 5 5" /></svg>
+              </button>
+              <input id="portfolio-search-input" type="search" role="combobox" placeholder="Search this portfolio" autocomplete="off" aria-label="Search this portfolio" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false">
+              <button class="voice-search" id="voice-search-button" type="button" aria-label="Start voice search" title="Start voice search" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2.5" width="6" height="12" rx="3" /><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3.5m-4 0h8" /></svg>
+              </button>
+            </form>
+            <p class="search-status" id="search-status" role="status" aria-live="polite"></p>
+            <div class="search-results" id="search-results" role="listbox" aria-label="Portfolio search results" hidden></div>
+          </div>
+          <a class="hero-link" href="#about">Get to know me <span aria-hidden="true">↓</span></a>
+        </div>
+        <img class="profile-photo" src="images/profile.jpg" alt="Portrait of Nishant">
+      </div>
+    </section>
+
+    <section class="content-section about-section" id="about">
+      <p class="section-label">A LITTLE INTRODUCTION</p>
+      <h2>About Me</h2>
+      <p>I am a first-year Civil Engineering undergraduate student at IIT Bombay.</p>
+    </section>
+
+    <section class="content-section interests-section" id="interests">
+      <p class="section-label">WHAT I'M EXPLORING</p>
+      <h2>Interests</h2>
+      <p>I'm exploring Civil Engineering and the ideas, skills, and teamwork that bring projects to life.</p>
+    </section>
+
+    <section class="content-section goals-section" id="goals">
+      <p class="section-label">LOOKING AHEAD</p>
+      <h2>Goals</h2>
+      <p>My goal is to keep learning, build a strong foundation in Civil Engineering, and take on new challenges.</p>
+    </section>
+
+    <section class="achievement-card" id="achievement" aria-labelledby="achievement-title">
+      <span class="achievement-badge">Achievement</span>
+      <p class="achievement-kicker">TEAM HIGHLIGHT</p>
+      <h2 id="achievement-title">Selected for Team AeRoVe</h2>
+      <p class="achievement-subtitle">Mechatronics Subsystem · IIT Bombay</p>
+      <p>I'm excited to be part of the Mechatronics Subsystem of Team AeRoVe at IIT Bombay, where I look forward to learning, collaborating and contributing to engineering projects.</p>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-copy">
+        <p class="contact-eyebrow">SAY HELLO</p>
+        <h2 id="contact-title">Let's Connect</h2>
+        <p>Feel free to connect with me or reach out!</p>
+      </div>
+      <div class="contact-links">
+        <a class="contact-card linkedin-card" href="https://www.linkedin.com/in/nishant-kumar-9760b0440/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile, opens in a new tab">
+          <span class="contact-icon linkedin-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.37V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.59 0 4.26 2.36 4.26 5.43v6.31ZM5.36 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.14 20.45H3.58V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z" /></svg>
+          </span>
+          <span class="contact-card-copy"><strong>LinkedIn</strong><span>Connect with me</span></span>
+          <span class="contact-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="contact-card instagram-card" href="https://www.instagram.com/nishantk.exe/" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile, opens in a new tab">
+          <span class="contact-icon instagram-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle class="instagram-dot" cx="17.5" cy="6.8" r="1" /></svg>
+          </span>
+          <span class="contact-card-copy"><strong>Instagram</strong><span>Follow along</span></span>
+          <span class="contact-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+  <script src="script.js" defer></script>
+</body>
+</html>
+
+
+
